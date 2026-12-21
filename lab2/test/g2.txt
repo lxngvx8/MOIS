@@ -1,0 +1,13 @@
+9 12
+a b
+a g
+b d
+b h
+b i
+c d
+c e
+d f
+e g
+e f
+f h
+h i

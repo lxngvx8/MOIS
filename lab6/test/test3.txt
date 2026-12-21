@@ -1,0 +1,6 @@
+3 2 a
+a b
+a c
+3 2 a
+a x
+a y

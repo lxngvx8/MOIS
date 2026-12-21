@@ -1,0 +1,18 @@
+9 8 a
+a b
+a c
+b d
+b e
+e f
+f g
+f h
+h l
+9 8 a
+a b
+a c
+b d
+b e
+e f
+f g
+g h
+g l

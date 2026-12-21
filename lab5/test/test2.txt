@@ -1,0 +1,7 @@
+2 6 6
+a b
+a c
+b c
+c d
+d e
+e f

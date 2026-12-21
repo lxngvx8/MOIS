@@ -1,0 +1,8 @@
+4 3 a
+a b
+a c
+a d
+4 3 a
+a b
+a c
+b d

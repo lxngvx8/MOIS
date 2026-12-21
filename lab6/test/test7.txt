@@ -1,0 +1,14 @@
+7 6 a
+a b
+a c
+b d
+b e
+c f
+d g
+7 6 a
+a b
+a c
+b d
+b e
+d f
+d g

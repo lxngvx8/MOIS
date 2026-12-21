@@ -1,0 +1,12 @@
+6 5 a
+a b
+a d
+b c
+d e
+d f
+6 5 a
+a b
+a e
+b c
+b d
+e f
